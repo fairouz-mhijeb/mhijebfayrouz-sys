@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**mhijebfayrouz-sys/mhijebfayrouz-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Fairouz Mhijeb 👋
 
-Here are some ideas to get you started:
+Computer Engineering student at AIAC, Morocco.
+Interested in Data Science and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+-  Computer Engineering student at AIAC
+-  Currently exploring Data Science and AI
+-  Previous internship in software development at Akilek Consulting
+-  Freelance Software Tester at uTest
+
+## Technical skills
+
+- **Programming:** Python, SQL, Java
+- **Web development:** Angular, TypeScript, REST APIs
+- **Tools:** Git, GitHub, Postman
+- **Software Testing:** Functional Testing, Exploratory Testing, Bug Reporting
+
+## Currently learning
+
+- Data Analysis
+- Data Engineering
+- Machine Learning
+- Artificial Intelligence
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/fairouz-mhijeb)
